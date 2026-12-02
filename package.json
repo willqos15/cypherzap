@@ -19,7 +19,7 @@
     "@fontsource-variable/geist": "^5.3.0",
     "@fontsource-variable/inter": "^5.3.0",
     "@tailwindcss/vite": "^4.3.3",
-    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "@whiskeysockets/baileys": "^7.0.0",
     "better-sqlite3": "^13.0.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
@@ -71,14 +71,14 @@
   "build": {
     "appId": "com.cypherzap",
     "productName": "CypherZap",
-     "publish": [
-    {
-      "provider": "github",
-      "owner": "willqos15",
-      "repo": "CypherZap-Releases",
-      "releaseType": "release"
-    }
-  ],
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "willqos15",
+        "repo": "CypherZap-Releases",
+        "releaseType": "release"
+      }
+    ],
     "directories": {
       "output": "release",
       "buildResources": "build"
@@ -91,7 +91,7 @@
       "icon": "build/icon.ico",
       "target": "nsis"
     },
-    "nsis":{
+    "nsis": {
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true
     }

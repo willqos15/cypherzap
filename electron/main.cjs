@@ -356,6 +356,7 @@ function scheduleReconnect(delay) {
 }
 
 
+
 app.whenReady().then(async () => {
   createWindow();
 
@@ -373,16 +374,7 @@ app.whenReady().then(async () => {
     }
   } catch (error) {
     console.error(
-      "Erro ao verificar licença:",
-      error
-    );
-  }
-
-  try {
-    await connectWhatsApp();
-  } catch (error) {
-    console.error(
-      "Erro ao iniciar WhatsApp:",
+      "Erro ao verificar licença ou iniciar WhatsApp:",
       error
     );
   }
@@ -393,6 +385,7 @@ app.whenReady().then(async () => {
     }
   });
 });
+
 
 app.on("window-all-closed", () => {
   if (process.platform !== "darwin") {
