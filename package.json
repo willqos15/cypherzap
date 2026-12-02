@@ -89,7 +89,8 @@
     ],
     "win": {
       "icon": "build/icon.ico",
-      "target": "nsis"
+      "target": "nsis",
+      "artifactName": "CypherZap-Setup.exe"
     },
     "nsis": {
       "createDesktopShortcut": true,
